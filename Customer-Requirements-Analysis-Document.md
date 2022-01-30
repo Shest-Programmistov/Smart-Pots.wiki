@@ -83,8 +83,8 @@ The following tasks were underestimated and not completed:
 1. generate statistics about the plants (13 / 8) - *Ganea Antonio*
 1. thoroughly test the functionalities (5 / 5) - *Dumitrescu Delia*
 1. integrate authentication within the app (5 / 5) - *Preda Mihai*
-1. populate database with real data (3 / 3) - *Preda Mihai*
-1. integrate MQTT (3 / 3) - *Tudor Raluca*
+1. populate database with real data (8 / 3) - *Preda Mihai*
+1. integrate MQTT (5 / 3) - *Tudor Raluca*
 
 The following tasks were underestimated and not completed:
 * estimate the time when the water container will be empty (13 / 5)
