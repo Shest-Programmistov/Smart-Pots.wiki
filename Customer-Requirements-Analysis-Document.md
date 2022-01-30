@@ -7,11 +7,13 @@ This **IoT** project aims at implementing **remote care for a potted plant** thr
 
 ## Application Objectives
 The application objectives are as follows:
-- Analyze the moisture level of the soil;
 - Automatically water the soil when required (automatic irrigation);
 - Provide optimal water supply based on environment and plant characteristics;
-- Monitor plant by querying climatic conditions (i.e. temperature, humidity and UV levels);
+- Monitor plant by querying climatic conditions (i.e. temperature and humidity);
 - Generate visual graphs with the polled values over time;
+- Analyze the moisture level.
+
+_Note:_ The following objective was not completed:
 - Provide a revival plan for underwatered/ overwatered plants.
 
 ## Target Group
@@ -35,45 +37,59 @@ want to have plants as decor, but not deal with the responsibility of watering t
 Based on what the users would ask for, the project requirements include the following:
 - remotely water the plants;
 - optimally choose water supply;
+- analyze data about plant water consumption, plot it and have it available for the user.
+
+_Note:_ The following requirements were not completed:
 - notify the user when the water container needs to be filled;
-- notify the user when odd behaviour has been detected;
-- analyze data about plant water consumption, plot it and have it available for the user;
+- notify the user when odd behavior has been detected.
 
 
 ## Requirements Interpretation and Prioritization
 ### 1. Functional/ Non-functional Tasks Labeling
 #### Functional Tasks
-- calculate the water quantity needed for the plant to thrive 
+- compute the water quantity needed for the plant to thrive, taking into  consideration the environment conditions and the plant characteristics;
+- store data about each plant in a flower pot.
+
+_Note:_ The following requirements were underestimated and eventually not completed:
 - constantly advise the user to refill the water container;
-- calculate the water quantity needed for the plant, taking into  consideration the environment conditions and the plant characteristics;
-- measure plant metadata in order to detect odd behaviour;
-- store data about each plant in a flower pot;
+- measure plant metadata in order to detect odd behavior.
+
 
 #### Non-functional Tasks
-- find a way to interact with the user (develop web or mobile app)
-- compute the plant metadata by a certain metric
-- find a way to analyze and plot the data
+- find a way to interact with the user (develop web or mobile app);
+- compute the plant metadata by a certain metric;
+- find a way to analyze and plot the data.
 
 ### 2. Grouping Tasks (value / difficulty)
-#### Frontend
-1. choose frontend technology for Web App (5 / 3) - *Ţifui Alexandru*
-2. define the conceptual design of the web page (5 / 2) - *Ţifui Alexandru*
-3. define UI/UX (3 / 3) - *Ţifui Alexandru*
-4. get plant characteristics from the user (13 / 5) - *Blahovici Andrei*
-5. send the user statistics about their plants (13 / 5) - *Tudor Raluca*
+As a team, we organized several meetings and successfully collaborated on developing the project. Our progress can be tracked on the PR list and Issues board.
 
-#### Backend
-6. choose technology for the web API and the DB (13 / 5) - *Dumitrescu Delia*
-7. define endpoints for the required actions (8 / 8) - *Preda Mihai*
-8. design the database (8 / 3) - *Ganea Antonio*
-9. define the architecture (13 / 8) - *Preda Mihai*
-10. choose the suitable network protocols (8 / 5) - *Dumitrescu Delia*
-11. measure plant characteristics (13 / 5) - *Dumitrescu Delia*
-12. calculate the amount of water necessary for the plant (13 / 8) - *Ganea Antonio*
-13. estimate the time when the water container will be empty (13 / 5) - *Preda Mihai*
-14. notify the user when the water container is empty (13 / 5) - *Ganea Antonio*
-15. generate statistics about the plants (13 / 8) - *Ganea Antonio*
+#### Front-End
+1. choose front-end technology for Web App (5 / 3) - *Ţifui Alexandru*
+1. define the conceptual design of the web page (5 / 2) - *Ţifui Alexandru*
+1. define UI/UX (3 / 3) - *Ţifui Alexandru*
+
+The following tasks were underestimated and not completed:
+* send the user statistics about their plants (13 / 5)
+* get plant characteristics from the user (13 / 5)
+
+#### Back-End
+1. choose technology for the web API and the DB (13 / 5) - @all
+1. define endpoints for the required actions (8 / 8) - @all
+1. design the database (8 / 3) - @all
+1. define the architecture (13 / 8) - @all
+1. choose the suitable network protocols (8 / 5) - *Tudor Raluca*
+1. measure plant characteristics (13 / 5) - *Dumitrescu Delia*
+1. calculate the amount of water necessary for the plant (13 / 8) - *Blahovici Andrei*
+1. generate statistics about the plants (13 / 8) - *Ganea Antonio*
+1. thoroughly test the functionalities (5 / 5) - *Dumitrescu Delia*
+1. integrate authentication within the app (5 / 5) - *Preda Mihai*
+1. populate database with real data (3 / 3) - *Preda Mihai*
+1. integrate MQTT (3 / 3) - *Tudor Raluca*
+
+The following tasks were underestimated and not completed:
+* estimate the time when the water container will be empty (13 / 5)
+* notify the user when the water container is empty (13 / 5)
+
 
 ## Issues value / difficulty diagram
-
 ![Issues Plot](https://github.com/Shest-Programmistov/Smart-Pots/blob/main/IssuesPlot.jpeg)
